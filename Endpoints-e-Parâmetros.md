@@ -17,13 +17,13 @@ Os principais parâmetros utilizados são: “platform” para filtrar por plata
 # Dados retornados
 
 Os dados retornados pela API incluem
-id (int) – identificador do jogo;
-title (String) – nome do jogo;
-thumbnail (String) – URL da imagem;
-genre (String) – gênero do jogo;
-platform (String) – plataforma do jogo;
-short_description (String) – breve descrição;
-publisher (String) – distribuidora;
-developer (String) – desenvolvedora;
-release_date (String) – data de lançamento;
+id (int) – identificador do jogo;<br>
+title (String) – nome do jogo;<br>
+thumbnail (String) – URL da imagem;<br>
+genre (String) – gênero do jogo;<br>
+platform (String) – plataforma do jogo;<br>
+short_description (String) – breve descrição;<br>
+publisher (String) – distribuidora;<br>
+developer (String) – desenvolvedora;<br>
+release_date (String) – data de lançamento;<br>
 freetogame_profile_url (String) – link do perfil no FreeToGame.
