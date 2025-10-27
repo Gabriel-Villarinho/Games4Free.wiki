@@ -16,7 +16,7 @@ Os principais parâmetros utilizados são: “platform” para filtrar por plata
 
 # Dados retornados
 
-Os dados retornados pela API incluem
+Os dados retornados pela API incluem<br>
 id (int) – identificador do jogo;<br>
 title (String) – nome do jogo;<br>
 thumbnail (String) – URL da imagem;<br>
